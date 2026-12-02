@@ -1,5 +1,5 @@
 # Ex.07 Restaurant Website
-## Date:
+## Date:30-11-2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -31,6 +31,8 @@ Publish the website in the given URL.
 
 
 ## OUTPUT:
+<img width="1910" height="678" alt="Screenshot 2026-12-02 085457" src="https://github.com/user-attachments/assets/b825464d-0970-4ea4-8da8-89e1ae2c63dd" />
+<img width="1905" height="931" alt="Screenshot 2026-12-02 085507" src="https://github.com/user-attachments/assets/9e67f6dc-ebdd-43d6-8608-3e9036bae32f" />
 
 
 ## RESULT:
